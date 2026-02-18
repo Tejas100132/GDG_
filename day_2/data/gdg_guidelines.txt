@@ -1,0 +1,43 @@
+# GDG Guidelines
+
+## About GDG (Google Developer Groups)
+
+Google Developer Groups (GDG) are community groups for developers and enthusiasts who are interested in Google technologies. These communities are open to anyone who wants to learn and share knowledge about Google's development tools and platforms.
+
+## Core Values
+
+1. **Openness**: GDG communities are open to everyone regardless of skill level
+2. **Learning**: We focus on learning and sharing knowledge
+3. **Community**: We build connections and support each other
+4. **Innovation**: We explore new technologies and creative solutions
+
+## Event Types
+
+- **Study Jams**: Collaborative learning sessions
+- **Hackathons**: Building projects together
+- **DevFests**: Large community conferences
+- **GDG on Campus**: University-based chapters
+- **Women Techmakers**: Supporting diversity in tech
+
+## Code of Conduct
+
+All GDG events follow the Google Community Guidelines. We are committed to providing a harassment-free, inclusive experience for everyone.
+
+## Getting Started
+
+To join a GDG chapter:
+1. Find your local chapter at gdg.community.dev
+2. Register for upcoming events
+3. Join the community communication channels
+4. Participate in events and activities
+
+## For Organizers
+
+If you'd like to start a GDG chapter:
+1. Complete the GDG Organizer application
+2. Complete the required training
+3. Follow the GDG Brand Guidelines
+4. Adhere to community policies
+
+For more information, visit: https://developers.google.com/community-groups
+
